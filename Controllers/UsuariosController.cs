@@ -252,7 +252,8 @@ public class UsuariosController : ControllerBase
     private bool TieneExt(string? phone)
         => !string.IsNullOrWhiteSpace(phone) && phone.IndexOf('x', StringComparison.OrdinalIgnoreCase) >= 0;
 
-    // Reemplazo robusto: "x123", " x123", " x 123" (may/min) -> " ext. 123"
+    // Reemplazo robusto: 
+    //"x123", " x123", " x 123" (may/min) -> " ext. 123"
     private string TelExt(string? phone)
     {
         if (string.IsNullOrWhiteSpace(phone)) return "";
