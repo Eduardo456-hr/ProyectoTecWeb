@@ -6,4 +6,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ClassLibrary1\trabajo1.Core.csproj" />
+    <ProjectReference Include="..\ClassLibrary2\Trabajo1.Infrastructure.csproj" />
+  </ItemGroup>
+
 </Project>
